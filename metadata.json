@@ -1,0 +1,5 @@
+{
+  "name": "Evaluador de Código Arduino",
+  "description": "Una aplicación educativa que utiliza IA para evaluar el código de programación de Arduino. Los usuarios se enfrentan a una serie de desafíos de programación y reciben retroalimentación instantánea, una puntuación y sugerencias para mejorar su código.",
+  "requestFramePermissions": []
+}
